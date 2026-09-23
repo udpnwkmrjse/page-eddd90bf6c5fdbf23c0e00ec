@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f4e4030eff62658e98d01a32",
+  "owner": "udpnwkmrjse",
+  "repo": "page-eddd90bf6c5fdbf23c0e00ec",
+  "title": "玛卡巴卡(Apointfun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eddd90bf6c5fdbf23c0e00ec",
+      "a": "玛卡巴卡(Apointfun)",
+      "b": "机场官网线路发布页",
+      "entity": "玛卡巴卡(Apointfun)",
+      "brand": "玛卡巴卡(Apointfun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b33d5e5b5b2a9790f68f15f2fb0144f9ef7fcb9817fb31c47ddde58d073ae7af",
+      "content": {
+        "primary_entity": "玛卡巴卡(Apointfun)",
+        "keyword1": "玛卡巴卡(Apointfun)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，订阅导入更顺畅。",
+          "AI_CLIENTS_TITLE": "客户端适配",
+          "AI_CLOSING_TEXT": "选好套餐，下载客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用玛卡巴卡",
+          "AI_DESCRIPTION": "，玛卡巴卡(Apointfun)提供基础版、旗舰版与团队版三档订阅，分别覆盖 3 台、5 台与 20 台设备，月流量从 100GB 到 1000GB。旗舰版支持 IPLC 专线游戏加速与全节点流媒体解锁，团队版增加 VIP 高带宽节点和企业定制路由。按年付可省两个月费用，选择适合自己设备数量与流量需求的套餐即可。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。根据常用设备数量选择对应套餐，避免多设备同时在线受限。",
+          "AI_FAQ_ANSWER_2": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏和实时应用；基础版为普通线路节点池，满足日常浏览。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。轻度使用选基础，多设备高清流媒体建议旗舰或团队版。",
+          "AI_FAQ_ANSWER_4": "可以。按年付仅需 ¥150/年、¥350/年、¥850/年，相当于节省两个月费用，适合长期稳定使用的场景。",
+          "AI_FAQ_ANSWER_5": "客户端通过订阅链接导入节点，不同设备使用对应客户端并按文档配置。建议先从一台设备导入测试，再扩展到其他设备。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "游戏加速优化适合哪些场景？",
+          "AI_FAQ_QUESTION_3": "每月流量用完了怎么办？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付有什么区别？",
+          "AI_FAQ_QUESTION_5": "如何在不同设备上配置订阅？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量和订阅周期三个角度快速选择。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月提供 100GB，旗舰版 ¥35/月提供 300GB 及 IPLC 专线，团队版 ¥85/月提供 1000GB 与 VIP 节点。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线，按实际连接设备数量挑选。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付仅需 ¥150/¥350/¥850，节省两个月费用，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "套餐对比",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "玛卡巴卡(Apointfun)提供多档海外加速订阅，覆盖基础、旗舰与团队三种方案，满足不同设备数量和流量需求。从普通线路到 IPLC 专线游戏加速，再到企业定制路由，按需选择并按客户端文档配置订阅即可。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需加速",
+          "AI_HIGHLIGHT_1": "三档套餐，流量从 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "年付省两个月，适合长期使用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月 100GB 支持 3 台设备，旗舰版 ¥35/月 300GB 支持 5 台设备并含 IPLC 专线，团队版 ¥85/月 1000GB 支持 20 台设备。按年付分别 ¥150/¥350/¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "对照设备数量和月流量需求，在基础版、旗舰版、团队版中选择合适的一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统版本和同时在线数量限制。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成节点配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "玛卡巴卡多端加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shijierc.cn",
+    "host": "shijierc.cn"
+  },
+  "file_hashes": {
+    "index.html": "a862ece8b7a637c30439117421f67070b867374af5f748ba85d025e48636fe28",
+    "sitemap.xml": "8f6d00e24e43961d7356e2487a36c06452cf04106a3cc6113603271204bce51b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e82a20b94dfe9491e91761c2c70b0c6a4fa4440490370f072459adeb78787a6a",
+    "robots.txt": "0caf7ea6f55bf837426487eff8c5462de2f6c025ee98260bbc0b486353dd568b",
+    "cd0dd6ef639691bef83f54b88d078637.txt": "693b8f238a3e0431030b72f377c4e6c9161e7e7f174dfc50ff62b83f4da7b681"
+  },
+  "revision": "b40ffffce78aa0634ede366d95b9d9823f474f97965d4100226787dd0d3b5c4f"
+}
